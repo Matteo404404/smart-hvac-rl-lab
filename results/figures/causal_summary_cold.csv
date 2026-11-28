@@ -1,0 +1,4 @@
+Policy,Comfort Dev [K],% In Band,Energy [kWh],Total Reward
+Thermostat,0.317,53.1,93.0,-47.4
+PID,0.15,64.6,91.813,-18.0
+SAC,0.184,65.6,91.114,-18.3
