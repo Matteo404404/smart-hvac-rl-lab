@@ -76,3 +76,7 @@ REPORT.md
 - The model is a single zone with one thermal node: no solar gains, humidity or neighbouring zones. Weather is a noisy sinusoid, not measured data.
 - The heater can only heat.
 - One SAC training run, evaluated on cold days.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
