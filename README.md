@@ -54,6 +54,12 @@ python scripts/plot_pareto.py
 
 Trained models are not in the repository, so the SAC rows above need the training step first. Training is stochastic, so a new run will not reproduce the table to the last digit.
 
+The notebooks cover the same steps with plots. 01 runs the baselines and needs no model. 02 loads the trained SAC model, plots its training curve and rebuilds the table above, asserting that it matches `results/logs/comparison.csv`; its training cell is off by default and runs only 2,000 steps when switched on. 03 shows the comfort-energy trade-off, the temperature distribution, heater power by time of day and the other day types. Notebooks 02 and 03 need `results/models/sac_hvac.zip`, and 02 also needs `results/logs/evaluations.npz`; the training command writes both. To re-run them (Jupyter comes with `.[dev]`):
+
+```bash
+jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
+```
+
 ## Layout
 
 ```
@@ -72,10 +78,9 @@ REPORT.md
 
 ## Limits
 
-- The notebooks and the `01_*`, `02_*`, `03_*` figures come from an earlier version of the package. They call functions that no longer exist (`run_rollouts`, `compute_metrics`, `train_sac`, ...), so they do not run against the current code, and their numbers do not match the table above. `results/logs/sac_eval.csv` dates from the same earlier version.
 - The model is a single zone with one thermal node: no solar gains, humidity or neighbouring zones. Weather is a noisy sinusoid, not measured data.
 - The heater can only heat.
-- One SAC training run, evaluated on cold days.
+- One SAC training run, trained on cold days only.
 
 ## License
 

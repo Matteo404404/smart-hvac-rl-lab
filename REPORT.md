@@ -232,7 +232,7 @@ This ensures that:
 
 ### Key Observation
 
-SAC learns anticipatory pre-heating behavior before occupied periods, reducing comfort violations during peak occupancy compared with the purely reactive thermostat controller.
+With identical weather and occupancy, SAC runs the heater at partial power, while the thermostat and PID switch between 0 and 6 kW. Averaged over 20 cold days, SAC's heater power does not rise ahead of the occupied hours (notebook 03, `results/figures/03_power_by_hour.png`), so the data do not show anticipatory pre-heating.
 
 Generated figures:
 
