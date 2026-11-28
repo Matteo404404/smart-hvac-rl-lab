@@ -179,10 +179,10 @@ H(\pi(\cdot|s_t))
 ### Network and Training Parameters
 
 - Policy network: MLP [64, 64]
-- Activation: tanh
+- Activation: ReLU (SB3 default)
 - Total timesteps: 200,000
 - Learning rate: 3e-4
-- Replay buffer: 100,000
+- Replay buffer: 200,000
 - Batch size: 256
 - Discount factor: 0.99
 - Target smoothing coefficient τ = 0.005
