@@ -20,7 +20,8 @@ ENV/
 .env
 .envrc
 
-# Jupyter
+# Test / Jupyter
+.pytest_cache/
 .ipynb_checkpoints/
 *.ipynb_convert/
 *.nbconvert.ipynb
@@ -37,12 +38,11 @@ ENV/
 # Project-specific
 # ======================
 
-# Results: models, logs, figures
+# Results: model checkpoints and raw eval logs (figures and CSV tables are tracked)
 results/models/
-results/logs/
-results/figures/
+results/logs/*.npz
 
-# TensorBoard o simili (se li usi)
+# TensorBoard
 runs/
 tb_logs/
 
