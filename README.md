@@ -2,6 +2,9 @@
 
 Heating control for a simulated single-zone building. The building is a first-order RC thermal model. A Soft Actor-Critic (SAC) agent sets heater power every 15 minutes and is compared with a hysteresis thermostat and a PID controller. A PPO trainer is included but was not used for the reported results.
 
+![Pipeline from the building model to SAC, PID and thermostat control, evaluation and the reported results](docs/diagram.png)
+*How it works, as of 17 Dec 2026. Source: [docs/diagram.html](docs/diagram.html).*
+
 ## Result
 
 Cold-day evaluation, 10 episodes of 24 hours (seeds 0 to 9), from `results/logs/comparison.csv`:
